@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Professional Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-section { padding-top: calc(var(--nav-height) + 3rem); }
+        .contact-wrapper { display: flex; gap: 4rem; flex-wrap: wrap; margin-top: 2rem; }
+        .contact-info { flex: 1; min-width: 300px; }
+        .contact-form-container { flex: 2; min-width: 300px; background: var(--card-bg); padding: 3rem; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        .info-item { margin-bottom: 2rem; display: flex; align-items: flex-start; gap: 1rem; }
+        .info-icon { width: 50px; height: 50px; background: rgba(59, 130, 246, 0.1); color: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+        .info-item h4 { margin-bottom: 0.2rem; }
+        .info-item p { margin-bottom: 0; }
+        
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; font-size: 0.95rem; }
+        .form-control { width: 100%; padding: 12px 16px; border: 1px solid var(--border-color); border-radius: 8px; background-color: var(--bg-color); color: var(--text-main); font-family: var(--font-family); font-size: 1rem; transition: border-color 0.3s; }
+        .form-control:focus { outline: none; border-color: var(--primary-color); }
+        textarea.form-control { resize: vertical; min-height: 150px; }
+        
+        #form-message { display: none; padding: 15px; border-radius: 8px; margin-bottom: 1.5rem; font-weight: 500; }
+        .msg-success { background-color: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid #10b981; }
+        .msg-error { background-color: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid #ef4444; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">DevPort.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="contact-section container">
+        <h1 class="section-title fade-in">Get In Touch</h1>
+        <p style="text-align: center; max-width: 600px; margin: 0 auto; margin-bottom: 3rem;" class="fade-in">Have a project in mind or just want to say hi? Feel free to reach out. I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+
+        <div class="contact-wrapper fade-in">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <h4>Location</h4>
+                        <p>San Francisco, CA, USA</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>alex@example.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 234 567 890</p>
+                    </div>
+                </div>
+                <div class="info-item" style="margin-top: 3rem;">
+                    <div>
+                        <h4>Follow Me</h4>
+                        <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
+                            <a href="#" style="color: var(--primary-color); font-weight: 600;">LinkedIn</a>
+                            <a href="#" style="color: var(--primary-color); font-weight: 600;">GitHub</a>
+                            <a href="#" style="color: var(--primary-color); font-weight: 600;">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <div id="form-message"></div>
+                <form id="contact-form" method="POST">
+                    <div class="grid-2">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" class="form-control" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email *</label>
+                            <input type="email" id="email" name="email" class="form-control" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control" placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" class="form-control" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" style="margin-top: 4rem;">
+        <div class="container"><p>&copy; 2026 Alex Johnson. All Rights Reserved.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Professional Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .projects-section { padding-top: calc(var(--nav-height) + 3rem); }
+        .filter-container { display: flex; justify-content: center; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap; }
+        .filter-btn { padding: 8px 16px; border: 2px solid var(--primary-color); background: transparent; color: var(--text-main); border-radius: 20px; cursor: pointer; font-weight: 500; transition: all 0.3s; }
+        .filter-btn:hover, .filter-btn.active { background: var(--primary-color); color: #fff; }
+        
+        .project-card { border: 1px solid var(--border-color); border-radius: 12px; overflow: hidden; background-color: var(--card-bg); transition: all 0.3s, transform 0.3s; }
+        .project-img { width: 100%; height: 220px; object-fit: cover; }
+        .project-info { padding: 1.5rem; }
+        .project-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .tech-stack { margin: 1rem 0; font-size: 0.85rem; color: var(--primary-color); font-weight: 600; }
+        .project-links { display: flex; gap: 1rem; margin-top: 1.5rem; }
+        .project-links a { color: var(--text-main); font-weight: 600; text-decoration: underline; font-size: 0.9rem; transition: color 0.3s; }
+        .project-links a:hover { color: var(--primary-color); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">DevPort.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="projects-section container">
+        <h1 class="section-title fade-in">My Portfolio</h1>
+        <p style="text-align: center; max-width: 600px; margin: 0 auto 3rem auto;" class="fade-in">A showcase of my recent work covering web applications, machine learning experiments, and UI/UX design.</p>
+
+        <div class="filter-container fade-in">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web App</button>
+            <button class="filter-btn" data-filter="ai">AI & ML</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+        </div>
+
+        <div class="grid-3" id="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card fade-in" data-category="web">
+                <img src="https://via.placeholder.com/400x250/2563eb/ffffff?text=Task+Manager" alt="Task Manager" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Task Manager SPA</h3>
+                    <p>A fast, responsive Single Page Application for managing daily tasks and team collaboration.</p>
+                    <div class="tech-stack">React • Node.js • Express • MongoDB</div>
+                    <div class="project-links">
+                        <a href="#">Github</a>
+                        <a href="#">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card fade-in" data-category="ai">
+                <img src="https://via.placeholder.com/400x250/10b981/ffffff?text=Image+Classifier" alt="AI Image Classifier" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">AI Image Classifier</h3>
+                    <p>A machine learning model deployed via Flask API that recognizes 100+ object categories in real-time.</p>
+                    <div class="tech-stack">Python • TensorFlow • Flask • React</div>
+                    <div class="project-links">
+                        <a href="#">Github</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card fade-in" data-category="web">
+                <img src="https://via.placeholder.com/400x250/8b5cf6/ffffff?text=E-Commerce" alt="E-Commerce API" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">E-Commerce Backend API</h3>
+                    <p>A robust headless e-commerce API supporting scalable product queries, payments, and auth.</p>
+                    <div class="tech-stack">PHP 8 • Laravel • MySQL • Stripe</div>
+                    <div class="project-links">
+                        <a href="#">Github</a>
+                        <a href="#">Documentation</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card fade-in" data-category="design">
+                <img src="https://via.placeholder.com/400x250/f59e0b/ffffff?text=Branding+Pack" alt="Branding Concept" class="project-img">
+                <div class="project-info">
+                    <h3 class="project-title">Fintech Branding Concept</h3>
+                    <p>A complete UI/UX kit and branding package designed for a modern fintech startup.</p>
+                    <div class="tech-stack">Figma • Adobe Illustrator</div>
+                    <div class="project-links">
+                        <a href="#">Behance</a>
+                        <a href="#">Dribbble</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container"><p>&copy; 2026 Alex Johnson. All Rights Reserved.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+</html>

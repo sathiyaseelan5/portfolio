@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Professional Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .resume-section { padding-top: calc(var(--nav-height) + 3rem); text-align: center; }
+        .resume-container { max-width: 800px; margin: 0 auto; text-align: left; background: var(--card-bg); padding: 3rem; border-radius: 12px; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 2rem; }
+        .resume-header { text-align: center; margin-bottom: 3rem; border-bottom: 1px solid var(--border-color); padding-bottom: 2rem; }
+        .resume-header h2 { font-size: 2rem; margin-bottom: 0.5rem; }
+        .resume-header p { color: var(--primary-color); font-weight: 500; }
+        .r-section { margin-bottom: 2.5rem; }
+        .r-title { color: var(--primary-color); font-size: 1.25rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px; }
+        .r-item { margin-bottom: 1.5rem; }
+        .r-item h4 { font-size: 1.1rem; color: var(--text-main); }
+        .r-item .r-meta { font-size: 0.9rem; color: var(--text-muted); font-style: italic; margin-bottom: 0.5rem; }
+        .r-item ul { padding-left: 1.2rem; list-style-type: disc; color: var(--text-muted); }
+        .r-item ul li { margin-bottom: 0.3rem; }
+        .dwd-btn-container { text-align: center; margin: 3rem 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">DevPort.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">🌙</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="resume-section container">
+        <h1 class="section-title fade-in">My Resume</h1>
+        <p class="fade-in">Review my career path and qualifications.</p>
+        
+        <div class="dwd-btn-container fade-in">
+            <a href="assets/resume.pdf" download="Alex_Johnson_Resume.pdf" class="btn btn-primary" style="font-size: 1.1rem; padding: 16px 32px;">
+                📄 Download PDF Resume
+            </a>
+        </div>
+
+        <div class="resume-container fade-in">
+            <div class="resume-header">
+                <h2>Alex Johnson</h2>
+                <p>Full-Stack Web Developer</p>
+                <div style="font-size: 0.9rem; color: var(--text-muted); margin-top: 10px;">
+                    alex@example.com • +1 234 567 890 • github.com/alexdev
+                </div>
+            </div>
+
+            <div class="r-section">
+                <h3 class="r-title">Professional Summary</h3>
+                <p>Innovative full-stack developer with 5+ years of experience designing, developing, and managing web applications and data platforms. Passionate about writing clean, maintainable code and solving complex performance issues.</p>
+            </div>
+
+            <div class="r-section">
+                <h3 class="r-title">Experience</h3>
+                <div class="r-item">
+                    <h4>Senior Full-Stack Developer</h4>
+                    <div class="r-meta">TechNova Solutions | San Francisco, CA | 2021 - Present</div>
+                    <ul>
+                        <li>Led a cross-functional team to completely refactor the legacy frontend into React, increasing load speeds by 40%.</li>
+                        <li>Designed and integrated strict RESTful PHP backend APIs to interface securely with PostgreSQL.</li>
+                        <li>Mentored junior developers through pair programming and standardized code reviews.</li>
+                    </ul>
+                </div>
+                <div class="r-item">
+                    <h4>Web Developer</h4>
+                    <div class="r-meta">Creative Digital | New York, NY | 2018 - 2021</div>
+                    <ul>
+                        <li>Developed responsive, accessibility-first websites for 30+ clients across different industries.</li>
+                        <li>Implemented custom WordPress and Laravel CMS solutions extending standard functionalities.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="r-section">
+                <h3 class="r-title">Education</h3>
+                <div class="r-item">
+                    <h4>B.S. in Computer Science</h4>
+                    <div class="r-meta">University of Technology | 2014 - 2018</div>
+                </div>
+            </div>
+
+            <div class="r-section">
+                <h3 class="r-title">Skills</h3>
+                <div class="r-item">
+                    <p><strong>Languages:</strong> JavaScript (ES6+), HTML5, CSS3, PHP, Python, SQL</p>
+                    <p><strong>Frameworks/Libraries:</strong> React, Next.js, Laravel, Node.js, Express</p>
+                    <p><strong>Tools/Platforms:</strong> Git, Docker, AWS, Webpack, Figma, MySQL</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container"><p>&copy; 2026 Alex Johnson. All Rights Reserved.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
